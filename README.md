@@ -24,7 +24,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,react,nodejs,express,mongodb,html,css,git,github,vscode,ps,pr,bootstrap,matlab,mysql,tailwind " alt="my Skills" />
+    <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,react,nodejs,express,mongodb,html,css,git,github,vscode,ps,pr,bootstrap,matlab,mysql,tailwind,docker " alt="my Skills" />
   </a>
 </p>
 
